@@ -1,0 +1,112 @@
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(180deg, black, white);
+}
+.container {
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+    background-color: rgb(233, 233, 44);
+    border-radius: 1rem;
+    box-shadow: 0px 0px 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+.secao-form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 1rem;
+
+    h2 {
+        text-align: center;
+        margin-bottom: 1.5rem;
+        text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+    }
+
+    .form-post {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+
+        label {
+            font-weight: 600;
+        }
+
+        input, textarea {
+            border: 1px solid rgba(0,0,0,0.2);
+            border-radius: 0.25rem;
+            padding: 0.25rem;
+        }
+
+        button {
+            background-color: black;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 0.25rem;
+            padding: 0.5rem 1rem;
+        }
+
+        &__titulo {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+    
+        &__conteudo {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+    
+    }
+}
+
+.secao-posts {
+    padding: 1rem;
+
+    h2 {
+        margin-bottom: 1rem;
+        text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+    }
+    &__lista-posts{
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .post {
+        padding: 1rem;
+        border: 3px solid rgba($color: #000000, $alpha: 0.8);
+        border-radius: 0.5rem;
+
+        button {
+            border: none;
+            cursor: pointer;
+            padding: 0.25rem 0.5rem;
+            border-radius: 0.25rem;
+            background-color: white;
+            color: black;
+            font-weight: 600;
+        }
+
+        &__conteudo {
+            margin-bottom: 1rem;
+        }
+
+        &__botoes {
+            display: flex;
+            justify-content: flex-end;
+            gap: 1rem;            
+        }
+
+        &__excluir {
+            background-color: red;
+        }
+
+    }
+}
